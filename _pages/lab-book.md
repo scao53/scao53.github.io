@@ -21,7 +21,7 @@ In this lab, we strive to foster an inclusive research community. We respect and
 
 ### Integrity
 
-In this lab, we are committed to ensuring research integrity, including data collection and analysis, literature review, writing, authorship, and presentation, etc. We take a hard line on research misconduct, including fabrication, falsification, or plagiarismWe, etc. We don't make assumptions; if we don't know, we ask questions. We acknowledge what we don’t know, can’t know (due to our unique positionality), or have yet to learn. We value reflexivity in our research practice. Our work is building a more inclusive and equitable society; this moral goal should lead us to pursue our research practice with integrity and act as a person with honesty. 
+In this lab, we are committed to ensuring research integrity, including data collection and analysis, literature review, writing, authorship, and presentation, etc. We take a hard line on research misconduct, including fabrication, falsification, or plagiarism, etc. We don't make assumptions; if we don't know, we ask questions. We acknowledge what we don’t know, can’t know (due to our unique positionality), or have yet to learn. We value reflexivity in our research practice. Our work is building a more inclusive and equitable society; this moral goal should lead us to pursue our research practice with integrity and act as a person with honesty. 
 
 ### Caring
 
