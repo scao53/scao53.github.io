@@ -9,6 +9,8 @@ author_profile: true
 
 Note: Student collaborators are <u>underlined</u> and include graduation year.
 
+**Cao, S.**, and von Schrader, S. (Forthcoming). “Examining the Association between Agency-Level Factors and Disabled Workers’ Perspectives Regarding Federal Accessibility Practices,” accepted at the *Employee Responsibilities and Rights Journal*.
+
 **Cao, S.**, <u>Yang, C. ’25J</u>, <u>Markert, E. ’25</u>, and <u>Xu, V.</u> (Forthcoming). “Relationship between the Request and Provision of Workplace Accommodations and Occupational-Level Factors,” accepted at the *Work: A Journal of Prevention, Assessment & Rehabilitation*.
 
 **Cao, S.**, <u>Merza, M. ’25</u>, <u>Silovsky, S. ’24</u>, <u>Tresvalles, N. ’24</u>, <u>Qin, L. ’26</u>, and <u>Susnea, S. ’25</u>. (2025). “Examining the Intersectional and Structural Issues of Routine Healthcare Utilization and Access Inequities for LGB People with Chronic Diseases,” *International Journal of Environmental Research and Public Health*. [https://www.mdpi.com/1660-4601/22/12/1830](https://www.mdpi.com/1660-4601/22/12/1830)
